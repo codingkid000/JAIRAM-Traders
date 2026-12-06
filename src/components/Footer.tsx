@@ -49,7 +49,7 @@ export default function Footer() {
                 <Sprout className="h-6 w-6 text-white" strokeWidth={2.2} />
               </span>
               <span className="flex flex-col leading-tight">
-                <span className="font-display text-lg font-extrabold text-white">Jairam Traders</span>
+                <span className="font-display text-lg font-extrabold text-white">Jairam agencies</span>
                 <span className="text-[11px] font-medium text-cream-100/60">Quality Edible Seeds</span>
               </span>
             </div>

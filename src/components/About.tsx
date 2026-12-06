@@ -52,13 +52,13 @@ export default function About() {
           <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-forest-50 px-4 py-1.5 text-sm font-semibold text-forest-700">
               <Sprout className="h-4 w-4" />
-              About Jairam Traders
+              About Jairam agencies
             </span>
             <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-forest-800 sm:text-4xl">
               Supplying quality edible seeds you can trust
             </h2>
             <p className="mt-5 text-base leading-relaxed text-forest-700/80 sm:text-lg">
-              Jairam Traders is a Nagercoil-based business specializing in edible
+              Jairam agencies is a Nagercoil-based business specializing in edible
               seeds. We are committed to providing our customers with a wide
               variety of quality seeds — from sesame and sunflower to flax,
               chia, and groundnuts — sourced with care and handled with

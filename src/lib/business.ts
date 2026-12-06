@@ -1,5 +1,5 @@
 export const BUSINESS = {
-  name: 'Jairam Traders',
+  name: 'Jairam agencies',
   category: 'Edible Seeds',
   address:
     '7-361 A, NGO Colony, Kottar P.O, Nagercoil, Kanyakumari District, Tamil Nadu – 629002, India.',

@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
             Why Choose Us
           </span>
           <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
-            Reasons customers trust Jairam Traders
+            Reasons customers trust Jairam agencies
           </h2>
           <p className="mt-4 text-base leading-relaxed text-cream-100/70 sm:text-lg">
             We focus on what matters most — quality products, dependable

@@ -84,7 +84,7 @@ export default function Contact() {
             Contact Us
           </span>
           <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight text-forest-800 sm:text-4xl">
-            Get in touch with Jairam Traders
+            Get in touch with Jairam agencies
           </h2>
           <p className="mt-4 text-base leading-relaxed text-forest-700/75 sm:text-lg">
             Have a question about our products or want to place an enquiry?
@@ -150,7 +150,7 @@ export default function Contact() {
             {/* Map */}
             <div className="overflow-hidden rounded-2xl border border-forest-100 shadow-sm">
               <iframe
-                title="Jairam Traders location on Google Maps"
+                title="Jairam agencies location on Google Maps"
                 src={MAPS_EMBED}
                 className="h-64 w-full"
                 loading="lazy"

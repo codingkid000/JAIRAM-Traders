@@ -47,7 +47,7 @@ export default function Navbar() {
                 scrolled ? 'text-forest-800' : 'text-white'
               }`}
             >
-              Jairam Traders
+              Jairam agencies
             </span>
             <span
               className={`text-[11px] font-medium tracking-wide transition-colors ${
