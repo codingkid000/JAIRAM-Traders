@@ -128,6 +128,22 @@ const INITIAL_PRODUCTS: Product[] = [
     image_url: 'https://makeshop-multi-images.akamaized.net/gmosp028/itemimages/029000000002.jpg',
     category: 'Oil Seeds',
   },
+
+{
+  id: 16,
+  name: 'Green Cardamom',
+  description: 'Premium green cardamom pods from India for spice wholesalers, exporters and food manufacturers.',
+  image_url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Green_Cardamom_Pods.jpg?width=800',
+  category: 'Spice Seeds',
+},
+{
+  id: 17,
+  name: 'Black Pepper',
+  description: 'Premium whole black peppercorns from India for wholesale distribution, spice traders and food processing.',
+  image_url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tellicherry_Black_Peppercorns.jpg?width=800',
+  category: 'Spice Seeds',
+},
+
 ];
 
 function buildWhatsAppLink(productName: string) {

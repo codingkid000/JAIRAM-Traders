@@ -93,7 +93,7 @@ export const products: Product[] = [
 export const business = {
   name: 'Jairam Traders',
   tagline: 'Premium Edible Seeds',
-  address: '7-361 A, NGO Colony, Kottar P.O, Nagercoil, Kanyakumari District, Tamil Nadu – 629002, India.',
+  address:  'B-20, 1- st floor,NGO Colony, Evans School Road, Kottar P. O, Nagercoil, Kanyakumari District -629002',
   office: '04652 224812',
   mobile: '+91 9442304812',
   email: 'jairamtraders2012@gmail.com',

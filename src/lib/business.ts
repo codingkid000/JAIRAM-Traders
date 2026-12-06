@@ -2,8 +2,8 @@ export const BUSINESS = {
   name: 'Jairam agencies',
   category: 'Edible Seeds',
   address:
-    '7-361 A, NGO Colony, Kottar P.O, Nagercoil, Kanyakumari District, Tamil Nadu – 629002, India.',
-  addressShort: 'NGO Colony, Kottar P.O, Nagercoil, Kanyakumari District, Tamil Nadu – 629002',
+    'B-20, 1- st floor,NGO Colony, Evans School Road, Kottar P. O, Nagercoil, Kanyakumari District -629002',
+  addressShort: 'B-20, 1- st floor,NGO Colony, Evans School Road, Kottar P. O, Nagercoil, Kanyakumari District -629002',
   officePhone: '04652 224812',
   officePhoneRaw: '04652224812',
   mobile: '+91 9442304812',
